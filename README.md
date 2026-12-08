@@ -11,4 +11,4 @@ Data Analyst based in Riyadh. I work with SQL, Power BI and Python, and I build 
 - **[PayDesk](https://github.com/shahwaiz000/paydesk)**: driver payroll system with n8n automations. It sends station salary emails and answers drivers' salary questions on Telegram.
 - **[Invoice & Payment Autopilot](https://github.com/shahwaiz000/invoice-autopilot)**: accounts payable automation with n8n and Gemini. It reads invoice emails, checks VAT and duplicates, and routes approvals.
 
-📫 Find me on [LinkedIn](https://www.linkedin.com/in/shahwaiz-bilal)
+📫 [LinkedIn](https://www.linkedin.com/in/shahwaiz-bilal) · 🌐 [Portfolio website](https://shahwaiz000.github.io)
